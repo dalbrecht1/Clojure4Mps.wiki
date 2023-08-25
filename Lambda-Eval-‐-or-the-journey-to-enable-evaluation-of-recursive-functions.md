@@ -1,0 +1,1 @@
+Clojure4Mps got an evaluate function for terms quite early on, but recur always posed to be a hard problem every time I intended to finally add those capacities to the behavioral code. Here are some of the ideas I pursued at some point and why they weren't possible in the end.
